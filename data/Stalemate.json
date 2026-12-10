@@ -9,7 +9,10 @@
     "password": "No Copy",
     "records": [
         {
-
+             "user": "wClare",
+            "link": "?",
+            "percent": 62,
+            "hz": 200
         }
     ]
 }
